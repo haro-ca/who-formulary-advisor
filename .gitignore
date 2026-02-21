@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+dist/
+*.egg-info/
+.env
+
+# Generated data (too large / derived)
+data/chroma/
+data/formulary.db
+data/WHO-doc.pdf
+
+# Test / tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# OS artefacts
+.DS_Store
+Thumbs.db

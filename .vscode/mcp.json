@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "who-formulary-advisor": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "who-advisor"],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}
