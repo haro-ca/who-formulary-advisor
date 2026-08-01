@@ -53,7 +53,7 @@ No LLM runs server-side. The server is a pure retrieval layer.
 
 ```bash
 # 1. Clone
-git clone https://github.com/haro-ca/who-formulary-advisor.git
+git clone https://github.com/h1sort/who-formulary-advisor.git
 cd who-formulary-advisor
 
 # 2. Install dependencies
